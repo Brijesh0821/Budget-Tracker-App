@@ -1,0 +1,126 @@
+body {
+  background: #f4f6fb;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 420px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 32px 24px 24px 24px;
+}
+
+h1 {
+  text-align: center;
+  color: #2d3a4b;
+  margin-bottom: 24px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+form input, form select {
+  flex: 1 1 120px;
+  padding: 8px;
+  border: 1px solid #dbe2ef;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+form button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  background: #3f72af;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+form button[type="button"] {
+  background: #f67280;
+}
+
+form button:hover {
+  background: #112d4e;
+}
+
+form button[type="button"]:hover {
+  background: #c0392b;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  background: #eaf0fb;
+  border-radius: 7px;
+  padding: 12px 10px;
+  margin-bottom: 18px;
+  font-size: 1.05rem;
+}
+
+.summary span {
+  font-weight: bold;
+}
+
+#transaction-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#transaction-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8fafc;
+  border: 1px solid #e3e6ed;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  font-size: 0.98rem;
+  transition: box-shadow 0.2s;
+}
+
+#transaction-list li:hover {
+  box-shadow: 0 2px 8px rgba(63, 114, 175, 0.08);
+}
+
+#transaction-list button {
+  background: #f67280;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+
+#transaction-list button:hover {
+  background: #c0392b;
+}
+
+@media (max-width: 500px) {
+  .container {
+    padding: 14px 4px 12px 4px;
+  }
+  form {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .summary {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.98rem;
+  }
+}
